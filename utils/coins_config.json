@@ -4696,6 +4696,42 @@
         },
         "electrum": [
             {
+                "url": "bit-e.minethepla.net:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "def#4726"
+                    }
+                ]
+            },
+            {
+                "url": "bit-e.minethepla.net:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "def#4726"
+                    }
+                ]
+            },
+            {
+                "url": "bit-e.outsidethebox.top:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "def#4726"
+                    }
+                ]
+            },
+            {
+                "url": "bit-e.outsidethebox.top:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "def#4726"
+                    }
+                ]
+            },
+            {
                 "url": "bitn-electrumx.wattxchange.app:50011",
                 "contact": [
                     {
@@ -7989,6 +8025,33 @@
             "github": "https://github.com/CatcoinCore"
         },
         "electrum": [
+            {
+                "url": "cat-electrum1.tbtechvn.com:50001",
+                "contact": [
+                    {
+                        "discord": "349778454872588299"
+                    }
+                ],
+                "protocol": "TCP"
+            },
+            {
+                "url": "cat-electrum1.tbtechvn.com:51001",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "349778454872588299"
+                    }
+                ]
+            },
+            {
+                "url": "cat-electrum1.tbtechvn.com:52001",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "349778454872588299"
+                    }
+                ]
+            },
             {
                 "url": "cat-electrum2.tbtechvn.com:50001",
                 "contact": [
