@@ -86,12 +86,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -332,6 +336,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -378,6 +386,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -423,12 +435,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -636,12 +652,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -688,12 +708,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -803,6 +827,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -842,12 +870,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -998,6 +1030,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -1095,12 +1131,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1252,6 +1292,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -1297,12 +1341,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1442,8 +1490,8 @@
             "https://electrum2.cipig.net:9447"
         ],
         "light_wallet_d_servers_wss": [
-            "https://electrum1.cipig.net:19447",
-            "https://electrum2.cipig.net:19447"
+            "https://arrr.electrum1.cipig.net:19447",
+            "https://arrr.electrum2.cipig.net:19447"
         ],
         "asset": "PIRATE",
         "fname": "Pirate",
@@ -1553,12 +1601,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1693,12 +1745,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1957,12 +2013,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2245,12 +2305,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2349,12 +2413,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2398,6 +2466,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -2483,12 +2555,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2642,12 +2718,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2694,12 +2774,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2903,12 +2987,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3295,12 +3383,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3451,12 +3543,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3565,12 +3661,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3709,15 +3809,6 @@
         "electrum": [
             {
                 "url": "bit-e.minethepla.net:50004",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "def#4726"
-                    }
-                ]
-            },
-            {
-                "url": "bit-e.outsidethebox.top:50004",
                 "protocol": "WSS",
                 "contact": [
                     {
@@ -3953,12 +4044,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4189,12 +4284,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4340,12 +4439,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4566,6 +4669,10 @@
                 "ws_url": "wss://gnosis.api.pocket.network"
             },
             {
+                "url": "https://gnosis.drpc.org",
+                "ws_url": "wss://gnosis.drpc.org"
+            },
+            {
                 "url": "https://rpc.gnosischain.com",
                 "ws_url": "wss://rpc.gnosischain.com/wss"
             }
@@ -4662,12 +4769,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4947,7 +5058,6 @@
         "segwit": true,
         "bech32_hrp": "bc",
         "txfee": 0,
-        "estimate_fee_mode": "ECONOMICAL",
         "mm2": 1,
         "required_confirmations": 1,
         "avg_blocktime": 600,
@@ -5022,7 +5132,6 @@
         },
         "orderbook_ticker": "BTC",
         "txfee": 0,
-        "estimate_fee_mode": "ECONOMICAL",
         "mm2": 1,
         "required_confirmations": 1,
         "avg_blocktime": 600,
@@ -5110,12 +5219,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5224,12 +5337,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5449,12 +5566,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5611,15 +5732,6 @@
         },
         "electrum": [
             {
-                "url": "btx-electrumx.coinsmunity.com:50003",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "[MadCatMining]#0677"
-                    }
-                ]
-            },
-            {
                 "url": "btx.electrum1.cipig.net:30069",
                 "protocol": "WSS",
                 "contact": [
@@ -5688,15 +5800,6 @@
         },
         "electrum": [
             {
-                "url": "btx-electrumx.coinsmunity.com:50003",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "[MadCatMining]#0677"
-                    }
-                ]
-            },
-            {
                 "url": "btx.electrum1.cipig.net:30069",
                 "protocol": "WSS",
                 "contact": [
@@ -5759,12 +5862,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5812,6 +5919,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -5965,12 +6076,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5982,7 +6097,7 @@
         "name": "Cascoin",
         "coinpaprika_id": "cas-cascoin",
         "coingecko_id": "",
-        "livecoinwatch_id": "",
+        "livecoinwatch_id": "____CAS",
         "explorer_url": "https://casplorer.com/",
         "explorer_tx_url": "tx/",
         "explorer_address_url": "address/",
@@ -6475,12 +6590,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -6524,6 +6643,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -6570,12 +6693,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -6673,11 +6800,6 @@
         "protocol": {
             "type": "UTXO"
         },
-        "utxo_merge_params": {
-            "merge_at": 50,
-            "check_every": 1000,
-            "max_merge_at_once": 40
-        },
         "derivation_path": "m/44'/682'",
         "links": {
             "github": "https://github.com/ShorelineCrypto/cheetahcoin",
@@ -6698,6 +6820,18 @@
             },
             {
                 "url": "electrum.shorelinecrypto.com:10009",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "support@shorelinecrypto.com"
+                    },
+                    {
+                        "discord": "honglu69#5911"
+                    }
+                ]
+            },
+            {
+                "url": "electrum2.mooo.com:10009",
                 "protocol": "WSS",
                 "contact": [
                     {
@@ -6747,12 +6881,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -6800,6 +6938,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -6912,6 +7054,54 @@
         ],
         "explorer_block_url": "block/"
     },
+    "CLC": {
+        "coin": "CLC",
+        "type": "Smart Chain",
+        "name": "Collider Coin",
+        "coinpaprika_id": "clc-collider-coin",
+        "coingecko_id": "",
+        "livecoinwatch_id": "",
+        "explorer_url": "https://clc.explorer.dexstats.info/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "Komodo Signed Message:\n",
+        "asset": "CLC",
+        "fname": "Collider Coin",
+        "rpcport": 31034,
+        "pubtype": 60,
+        "p2shtype": 85,
+        "wiftype": 188,
+        "txversion": 4,
+        "overwintered": 1,
+        "mm2": 1,
+        "required_confirmations": 5,
+        "avg_blocktime": 60,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "derivation_path": "m/44'/141'",
+        "trezor_coin": "Komodo",
+        "electrum": [
+            {
+                "url": "v2.cryptocollider.com:5001",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "electrumx@cryptocollider.com"
+                    },
+                    {
+                        "discord": "collider#6160"
+                    }
+                ]
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
     "CLP-BEP20": {
         "coin": "CLP-BEP20",
         "type": "BEP-20",
@@ -6947,12 +7137,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7045,12 +7239,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7437,6 +7635,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -7576,12 +7778,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7622,12 +7828,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7832,12 +8042,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7926,11 +8140,6 @@
         "avg_blocktime": 150,
         "protocol": {
             "type": "UTXO"
-        },
-        "utxo_merge_params": {
-            "merge_at": 50,
-            "check_every": 1200,
-            "max_merge_at_once": 40
         },
         "derivation_path": "m/44'/5'",
         "trezor_coin": "Dash",
@@ -8163,11 +8372,6 @@
         "protocol": {
             "type": "UTXO"
         },
-        "utxo_merge_params": {
-            "merge_at": 50,
-            "check_every": 1100,
-            "max_merge_at_once": 40
-        },
         "derivation_path": "m/44'/20'",
         "trezor_coin": "DigiByte",
         "links": {
@@ -8237,11 +8441,6 @@
         "avg_blocktime": 15,
         "protocol": {
             "type": "UTXO"
-        },
-        "utxo_merge_params": {
-            "merge_at": 50,
-            "check_every": 1100,
-            "max_merge_at_once": 40
         },
         "derivation_path": "m/84'/20'",
         "trezor_coin": "DigiByte",
@@ -8434,12 +8633,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -8684,12 +8887,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -8882,12 +9089,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -8931,6 +9142,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -8976,12 +9191,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9384,12 +9603,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9474,12 +9697,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9526,12 +9753,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9701,12 +9932,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9753,12 +9988,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9822,64 +10061,6 @@
             }
         ],
         "explorer_block_url": "block/"
-    },
-    "EMC2": {
-        "coin": "EMC2",
-        "type": "UTXO",
-        "name": "Einsteinium",
-        "coinpaprika_id": "emc2-einsteinium",
-        "coingecko_id": "einsteinium",
-        "livecoinwatch_id": "EMC2",
-        "explorer_url": "https://chainz.cryptoid.info/emc2/",
-        "explorer_tx_url": "tx.dws?",
-        "explorer_address_url": "address.dws?",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "sign_message_prefix": "Einsteinium Signed Message:\n",
-        "fname": "Einsteinium",
-        "rpcport": 41879,
-        "pubtype": 33,
-        "p2shtype": 5,
-        "wiftype": 176,
-        "txfee": 100000,
-        "dust": 54600,
-        "mm2": 1,
-        "required_confirmations": 5,
-        "avg_blocktime": 60,
-        "protocol": {
-            "type": "UTXO"
-        },
-        "derivation_path": "m/44'/41'",
-        "electrum": [
-            {
-                "url": "emc2.electrum1.cipig.net:30062",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "cipi@komodoplatform.com"
-                    },
-                    {
-                        "discord": "cipi#4502"
-                    }
-                ]
-            },
-            {
-                "url": "emc2.electrum2.cipig.net:30062",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "cipi@komodoplatform.com"
-                    },
-                    {
-                        "discord": "cipi#4502"
-                    }
-                ]
-            }
-        ],
-        "explorer_block_url": "block.dws?"
     },
     "ENA-ERC20": {
         "coin": "ENA-ERC20",
@@ -9976,6 +10157,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -10022,6 +10207,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -10229,12 +10418,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10275,12 +10468,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10429,6 +10626,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/",
@@ -10476,6 +10677,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/",
@@ -10522,12 +10727,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10684,6 +10893,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -10730,6 +10943,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -10822,6 +11039,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -10921,6 +11142,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -11021,6 +11246,10 @@
             {
                 "url": "https://gnosis.api.pocket.network",
                 "ws_url": "wss://gnosis.api.pocket.network"
+            },
+            {
+                "url": "https://gnosis.drpc.org",
+                "ws_url": "wss://gnosis.drpc.org"
             },
             {
                 "url": "https://rpc.gnosischain.com",
@@ -11461,12 +11690,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -11616,12 +11849,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -11722,12 +11959,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -11816,11 +12057,6 @@
         "protocol": {
             "type": "UTXO"
         },
-        "utxo_merge_params": {
-            "merge_at": 50,
-            "check_every": 1100,
-            "max_merge_at_once": 40
-        },
         "derivation_path": "m/44'/136'",
         "trezor_coin": "Firo",
         "links": {
@@ -11908,12 +12144,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12261,12 +12501,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12415,12 +12659,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12515,12 +12763,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12670,12 +12922,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12849,12 +13105,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12960,12 +13220,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13331,6 +13595,10 @@
                 "ws_url": "wss://gnosis.api.pocket.network"
             },
             {
+                "url": "https://gnosis.drpc.org",
+                "ws_url": "wss://gnosis.drpc.org"
+            },
+            {
                 "url": "https://rpc.gnosischain.com",
                 "ws_url": "wss://rpc.gnosischain.com/wss"
             }
@@ -13374,12 +13642,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13424,12 +13696,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13477,12 +13753,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13779,12 +14059,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13826,12 +14110,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13929,6 +14217,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -14141,6 +14433,10 @@
                 "ws_url": "wss://gnosis.api.pocket.network"
             },
             {
+                "url": "https://gnosis.drpc.org",
+                "ws_url": "wss://gnosis.drpc.org"
+            },
+            {
                 "url": "https://rpc.gnosischain.com",
                 "ws_url": "wss://rpc.gnosischain.com/wss"
             }
@@ -14239,6 +14535,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -14441,12 +14741,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -14555,6 +14859,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -14754,12 +15062,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -14912,12 +15224,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15326,12 +15642,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15586,12 +15906,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15692,12 +16016,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15797,12 +16125,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15849,12 +16181,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15995,12 +16331,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16102,12 +16442,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16255,12 +16599,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16559,12 +16907,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16666,12 +17018,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16773,12 +17129,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16813,11 +17173,6 @@
         "avg_blocktime": 60,
         "protocol": {
             "type": "UTXO"
-        },
-        "utxo_merge_params": {
-            "merge_at": 50,
-            "check_every": 1100,
-            "max_merge_at_once": 40
         },
         "derivation_path": "m/44'/141'",
         "trezor_coin": "Komodo",
@@ -16896,12 +17251,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16985,12 +17344,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17196,12 +17559,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17645,12 +18012,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17959,6 +18330,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -18005,6 +18380,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -18044,12 +18423,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18148,12 +18531,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18195,12 +18582,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18307,12 +18698,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18472,12 +18867,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18578,6 +18977,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -18618,12 +19021,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18660,11 +19067,6 @@
         "avg_blocktime": 150,
         "protocol": {
             "type": "UTXO"
-        },
-        "utxo_merge_params": {
-            "merge_at": 50,
-            "check_every": 1200,
-            "max_merge_at_once": 40
         },
         "derivation_path": "m/44'/2'",
         "trezor_coin": "Litecoin",
@@ -18736,11 +19138,6 @@
         "avg_blocktime": 150,
         "protocol": {
             "type": "UTXO"
-        },
-        "utxo_merge_params": {
-            "merge_at": 50,
-            "check_every": 1200,
-            "max_merge_at_once": 40
         },
         "derivation_path": "m/84'/2'",
         "trezor_coin": "Litecoin",
@@ -18930,12 +19327,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19031,12 +19432,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19307,12 +19712,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19667,6 +20076,65 @@
         ],
         "explorer_block_url": "block/"
     },
+    "MEOWS": {
+        "coin": "MEOWS",
+        "type": "UTXO",
+        "name": "KittehCoin",
+        "coinpaprika_id": "",
+        "coingecko_id": "",
+        "livecoinwatch_id": "",
+        "explorer_url": "https://explorer.kittehcoin.ca/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "KittehCoin Signed Message:\n",
+        "fname": "KittehCoin",
+        "rpcport": 22565,
+        "pubtype": 45,
+        "p2shtype": 22,
+        "wiftype": 173,
+        "segwit": true,
+        "bech32_hrp": "meows",
+        "txfee": 1000,
+        "dust": 5460,
+        "decimals": 8,
+        "mm2": 1,
+        "required_confirmations": 6,
+        "avg_blocktime": 60,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "derivation_path": "m/44'/0'",
+        "links": {
+            "github": "https://github.com/kittehcoin/KittehCoin2.0",
+            "homepage": "https://kittehcoin.ca"
+        },
+        "electrum": [
+            {
+                "url": "electrum1.kittehcoin.ca:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "kittehcoindev@gmail.com"
+                    }
+                ]
+            },
+            {
+                "url": "electrum2.kittehcoin.ca:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "kittehcoindev@gmail.com"
+                    }
+                ]
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
     "MEWC": {
         "coin": "MEWC",
         "type": "UTXO",
@@ -19837,12 +20305,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19938,12 +20410,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20030,12 +20506,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20293,12 +20773,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20493,6 +20977,10 @@
             {
                 "url": "mona.electrum1.cipig.net:30071",
                 "protocol": "WSS"
+            },
+            {
+                "url": "mona.electrum2.cipig.net:30071",
+                "protocol": "WSS"
             }
         ],
         "explorer_block_url": "block/"
@@ -20541,6 +21029,10 @@
         "electrum": [
             {
                 "url": "mona.electrum1.cipig.net:30071",
+                "protocol": "WSS"
+            },
+            {
+                "url": "mona.electrum2.cipig.net:30071",
                 "protocol": "WSS"
             }
         ],
@@ -20638,6 +21130,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -20741,6 +21237,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -20790,6 +21290,14 @@
             {
                 "url": "https://moonriver.api.onfinality.io/public",
                 "ws_url": "wss://moonriver.api.onfinality.io/public-ws"
+            },
+            {
+                "url": "https://moonriver.drpc.org",
+                "ws_url": "wss://moonriver.drpc.org"
+            },
+            {
+                "url": "https://rpc.api.moonriver.moonbeam.network",
+                "ws_url": "wss://wss.api.moonriver.moonbeam.network"
             }
         ],
         "explorer_block_url": "block/",
@@ -20834,10 +21342,6 @@
             {
                 "url": "https://moonbeam.api.onfinality.io/public",
                 "ws_url": "wss://moonbeam.api.onfinality.io/public-ws"
-            },
-            {
-                "url": "https://moonbeam.drpc.org",
-                "ws_url": "wss://moonbeam.drpc.org"
             }
         ],
         "explorer_block_url": "block/",
@@ -20924,12 +21428,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20976,12 +21484,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21015,11 +21527,6 @@
         "protocol": {
             "type": "UTXO"
         },
-        "utxo_merge_params": {
-            "merge_at": 50,
-            "check_every": 1000,
-            "max_merge_at_once": 40
-        },
         "derivation_path": "m/44'/681'",
         "links": {
             "github": "https://github.com/ShorelineCrypto/nengcoin",
@@ -21040,6 +21547,18 @@
             },
             {
                 "url": "electrum.shorelinecrypto.com:10003",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "support@shorelinecrypto.com"
+                    },
+                    {
+                        "discord": "honglu69#5911"
+                    }
+                ]
+            },
+            {
+                "url": "electrum2.mooo.com:10003",
                 "protocol": "WSS",
                 "contact": [
                     {
@@ -21089,12 +21608,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21566,12 +22089,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21730,12 +22257,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21837,12 +22368,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22099,12 +22634,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22211,6 +22750,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -22500,6 +23043,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -22594,12 +23141,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22701,12 +23252,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22753,6 +23308,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -22807,6 +23366,15 @@
                 "contact": [
                     {
                         "discord": "925046926607515678"
+                    }
+                ]
+            },
+            {
+                "url": "pepewx3.duckdns.org:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "1495442044640952366"
                     }
                 ]
             }
@@ -22897,11 +23465,6 @@
         "protocol": {
             "type": "UTXO",
             "chain_variant": "PIVX"
-        },
-        "utxo_merge_params": {
-            "merge_at": 50,
-            "check_every": 1100,
-            "max_merge_at_once": 40
         },
         "derivation_path": "m/44'/119'",
         "electrum": [
@@ -23384,12 +23947,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -23706,6 +24273,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -23745,12 +24316,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24146,12 +24721,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -25627,6 +26206,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -25673,6 +26256,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -25818,12 +26405,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26107,12 +26698,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26214,12 +26809,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26267,12 +26866,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26416,12 +27019,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26576,12 +27183,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26734,6 +27345,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -26819,12 +27434,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26977,12 +27596,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27087,6 +27710,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -27129,6 +27756,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -27214,12 +27845,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27373,12 +28008,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27419,12 +28058,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27574,12 +28217,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27784,6 +28431,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -28064,12 +28715,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -28113,6 +28768,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -28159,6 +28818,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -28370,6 +29033,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -28470,15 +29137,68 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
+        "explorer_block_url": "block/"
+    },
+    "TKL": {
+        "coin": "TKL",
+        "type": "Smart Chain",
+        "name": "Tokel",
+        "coinpaprika_id": "tkl-tokel",
+        "coingecko_id": "tokel",
+        "livecoinwatch_id": "TKL",
+        "explorer_url": "https://explorer.tokel.io/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "Komodo Signed Message:\n",
+        "asset": "TOKEL",
+        "fname": "Tokel",
+        "is_privacy_coin": true,
+        "rpcport": 29405,
+        "pubtype": 60,
+        "p2shtype": 85,
+        "wiftype": 188,
+        "txversion": 4,
+        "overwintered": 1,
+        "mm2": 1,
+        "required_confirmations": 5,
+        "avg_blocktime": 60,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "derivation_path": "m/44'/141'",
+        "trezor_coin": "Komodo",
+        "electrum": [
+            {
+                "url": "1.eu.tokel.electrum.dexstats.info:9077",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "chmex@dexstats.info"
+                    },
+                    {
+                        "discord": "chmex#0686"
+                    }
+                ]
+            }
+        ],
         "explorer_block_url": "block/"
     },
     "TON-ERC20": {
@@ -28571,12 +29291,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -28667,97 +29391,21 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
         "explorer_block_url": "block/",
         "binance_id": "TRX"
-    },
-    "TRX": {
-        "coin": "TRX",
-        "type": "TRX",
-        "name": "TRON",
-        "coinpaprika_id": "",
-        "coingecko_id": "",
-        "livecoinwatch_id": "TRX",
-        "explorer_url": "https://tronscan.org/",
-        "explorer_tx_url": "#/transaction/",
-        "explorer_address_url": "#/address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": true,
-        "fname": "TRON",
-        "mm2": 1,
-        "decimals": 6,
-        "avg_blocktime": 0.45,
-        "required_confirmations": 1,
-        "derivation_path": "m/44'/195'",
-        "protocol": {
-            "type": "TRX",
-            "protocol_data": {
-                "network": "Mainnet"
-            }
-        },
-        "nodes": [
-            {
-                "url": "https://tron.drpc.org",
-                "ws_url": "wss://tron.drpc.org"
-            },
-            {
-                "url": "https://tron.rpc.sentio.xyz",
-                "ws_url": "wss://tron.rpc.sentio.xyz"
-            }
-        ],
-        "explorer_block_url": "#/block/",
-        "binance_id": "TRX"
-    },
-    "USDT-TRC20": {
-        "coin": "USDT-TRC20",
-        "type": "TRC-20",
-        "name": "Tether",
-        "coinpaprika_id": "",
-        "coingecko_id": "",
-        "livecoinwatch_id": "USDT",
-        "explorer_url": "https://tronscan.org/",
-        "explorer_tx_url": "#/transaction/",
-        "explorer_address_url": "#/address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": true,
-        "fname": "Tether",
-        "mm2": 1,
-        "decimals": 6,
-        "derivation_path": "m/44'/195'",
-        "protocol": {
-            "type": "TRC20",
-            "protocol_data": {
-                "platform": "TRX",
-                "contract_address": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t"
-            }
-        },
-        "contract_address": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-        "parent_coin": "TRX",
-        "nodes": [
-            {
-                "url": "https://tron.drpc.org",
-                "ws_url": "wss://tron.drpc.org"
-            },
-            {
-                "url": "https://tron.rpc.sentio.xyz",
-                "ws_url": "wss://tron.rpc.sentio.xyz"
-            }
-        ],
-        "explorer_block_url": "#/block/"
     },
     "TRYB-AVX20": {
         "coin": "TRYB-AVX20",
@@ -28853,6 +29501,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -28892,12 +29544,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29046,12 +29702,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29251,12 +29911,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29715,12 +30379,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29922,12 +30590,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29971,6 +30643,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -30017,6 +30693,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -30166,12 +30846,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30219,6 +30903,10 @@
             {
                 "url": "https://gnosis.api.pocket.network",
                 "ws_url": "wss://gnosis.api.pocket.network"
+            },
+            {
+                "url": "https://gnosis.drpc.org",
+                "ws_url": "wss://gnosis.drpc.org"
             },
             {
                 "url": "https://rpc.gnosischain.com",
@@ -30647,12 +31335,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30805,12 +31497,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30854,6 +31550,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -30942,6 +31642,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -31221,12 +31925,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -31331,6 +32039,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -31373,6 +32085,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -31523,6 +32239,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -31620,12 +32340,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -31857,12 +32581,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -32100,12 +32828,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -32317,6 +33049,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -32362,12 +33098,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -32575,6 +33315,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -32615,12 +33359,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -32664,6 +33412,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -32975,6 +33727,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -33061,12 +33817,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -33219,12 +33979,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -33368,6 +34132,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -33510,6 +34278,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -33550,12 +34322,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -33604,6 +34380,10 @@
             {
                 "url": "https://gnosis.api.pocket.network",
                 "ws_url": "wss://gnosis.api.pocket.network"
+            },
+            {
+                "url": "https://gnosis.drpc.org",
+                "ws_url": "wss://gnosis.drpc.org"
             },
             {
                 "url": "https://rpc.gnosischain.com",
@@ -33760,12 +34540,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -33920,12 +34704,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34296,12 +35084,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34449,6 +35241,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -34607,12 +35403,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34700,12 +35500,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34868,12 +35672,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34967,6 +35775,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -35012,12 +35824,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35171,12 +35987,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35434,12 +36254,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35483,6 +36307,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -35575,6 +36403,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -35678,6 +36510,10 @@
             {
                 "url": "https://gnosis.api.pocket.network",
                 "ws_url": "wss://gnosis.api.pocket.network"
+            },
+            {
+                "url": "https://gnosis.drpc.org",
+                "ws_url": "wss://gnosis.drpc.org"
             },
             {
                 "url": "https://rpc.gnosischain.com",
@@ -35913,12 +36749,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35965,12 +36805,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37208,12 +38052,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37309,12 +38157,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37353,7 +38205,7 @@
         },
         "derivation_path": "m/44'/5718349'",
         "links": {
-            "github": "https://github.com/wamcoin-Project/wam-coin",
+            "github": "https://github.com/wam-coin/wamcore",
             "homepage": "https://wamcoin.org"
         },
         "electrum": [
@@ -37476,12 +38328,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37824,12 +38680,16 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",

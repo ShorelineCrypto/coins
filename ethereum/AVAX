@@ -14,10 +14,10 @@
       "ws_url": "wss://avalanche.drpc.org"
     },
     {
-      "url": "https://avalanche.rpc.sentio.xyz"
+      "url": "https://avax.api.pocket.network"
     },
     {
-      "url": "https://avax.api.pocket.network"
+      "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
     }
   ]
 }
