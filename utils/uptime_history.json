@@ -268,6 +268,9 @@
       "https://avalanche.drpc.org": {
         "1792993807": "online"
       },
+      "https://avalanche.gateway.tenderly.co": {
+        "1797748215": "online"
+      },
       "https://avalanche.rpc.sentio.xyz": {
         "1792993807": "online"
       },
@@ -965,6 +968,9 @@
         "1797033845": "offline",
         "1797036795": "online"
       },
+      "https://bsc-dataseed.bnbchain.org": {
+        "1797740761": "online"
+      },
       "https://bsc-dataseed1.ninicoin.io": {
         "1792993807": "online"
       },
@@ -974,11 +980,17 @@
       "https://bsc-dataseed3.bnbchain.org": {
         "1792993807": "online"
       },
+      "https://bsc-mainnet.public.blastapi.io": {
+        "1797951556": "offline"
+      },
       "https://bsc-rpc.blockreq.com/v1/rpc/public": {
         "1797307036": "online"
       },
       "https://bsc-rpc.publicnode.com": {
         "1792993807": "online"
+      },
+      "https://bsc.api.pocket.network": {
+        "1797740761": "online"
       },
       "https://bsc.blockrazor.xyz": {
         "1797011372": "online"
@@ -1228,6 +1240,9 @@
       "1792993807": "online"
     },
     "by_server": {
+      "159.69.73.223:5130": {
+        "1797841271": "online"
+      },
       "_metadata": {
         "electrum1.btcz.rocks:50002": {
           "contact": [
@@ -1274,19 +1289,19 @@
       },
       "electrum1.btcz.rocks:50002": {
         "1792993807": "online",
-        "1797733113": "offline"
+        "1797740761": "offline"
       },
       "electrum1.btcz.rocks:50004": {
         "1792993807": "online",
-        "1797733113": "offline"
+        "1797740761": "offline"
       },
       "electrum2.btcz.rocks:50002": {
         "1792993807": "online",
-        "1797733113": "offline"
+        "1797740761": "offline"
       },
       "electrum2.btcz.rocks:50004": {
         "1792993807": "online",
-        "1797733113": "offline"
+        "1797740761": "offline"
       },
       "electrum3.btcz.rocks:50002": {
         "1792993807": "offline",
@@ -2346,6 +2361,9 @@
       "1792993807": "online"
     },
     "by_server": {
+      "159.69.73.223:5023": {
+        "1797897674": "online"
+      },
       "dgb.electrum1.cipig.net:10059": {
         "1792993807": "online"
       },
@@ -2371,6 +2389,9 @@
       "1792993807": "online"
     },
     "by_server": {
+      "159.69.73.223:5023": {
+        "1797897674": "online"
+      },
       "dgb.electrum1.cipig.net:10059": {
         "1792993807": "online"
       },
@@ -2393,7 +2414,8 @@
   },
   "DGC": {
     "all": {
-      "1792993807": "online"
+      "1792993807": "online",
+      "1797951556": "offline"
     },
     "by_server": {
       "_metadata": {
@@ -2438,6 +2460,34 @@
               "discord": "475820011634819072"
             }
           ]
+        },
+        "electrum1.getlynx.io:8002": {
+          "contact": [
+            {
+              "discord": "668310974083629056"
+            }
+          ]
+        },
+        "electrum1.getlynx.io:8003": {
+          "contact": [
+            {
+              "discord": "668310974083629056"
+            }
+          ]
+        },
+        "electrum2.getlynx.io:8002": {
+          "contact": [
+            {
+              "discord": "668310974083629056"
+            }
+          ]
+        },
+        "electrum2.getlynx.io:8003": {
+          "contact": [
+            {
+              "discord": "668310974083629056"
+            }
+          ]
         }
       },
       "dgc-ex-four.ewmci.online:50001": {
@@ -2459,16 +2509,20 @@
         "1792993807": "offline"
       },
       "electrum1.getlynx.io:8002": {
-        "1793203949": "online"
+        "1793203949": "online",
+        "1797951556": "offline"
       },
       "electrum1.getlynx.io:8003": {
-        "1793203949": "online"
+        "1793203949": "online",
+        "1797951556": "offline"
       },
       "electrum2.getlynx.io:8002": {
-        "1793203949": "online"
+        "1793203949": "online",
+        "1797951556": "offline"
       },
       "electrum2.getlynx.io:8003": {
-        "1793203949": "online"
+        "1793203949": "online",
+        "1797951556": "offline"
       },
       "electrumx.dgc.ewmcx.org:50001": {
         "1792993807": "online",
@@ -3110,7 +3164,11 @@
         "1792993807": "online",
         "1793516861": "offline",
         "1793553574": "online",
-        "1797177678": "offline"
+        "1797177678": "offline",
+        "1797951556": "online"
+      },
+      "https://geth-at.etc-network.info": {
+        "1797951556": "online"
       },
       "https://rpc.classix.dev": {
         "1796702149": "online"
@@ -3668,6 +3726,13 @@
             }
           ]
         },
+        "electrumx1.flopcoin.net:443": {
+          "contact": [
+            {
+              "discord": "nucash"
+            }
+          ]
+        },
         "flop-electrum.wattxchange.app:443": {
           "contact": [
             {
@@ -3683,6 +3748,9 @@
       "electrumx1.flopcoin.net:10004": {
         "1792993807": "offline",
         "1795699887": "online"
+      },
+      "electrumx1.flopcoin.net:443": {
+        "1797916980": "offline"
       },
       "flop-electrum.wattxchange.app:443": {
         "1792993807": "offline",
@@ -3902,7 +3970,8 @@
         "1793625583": "online",
         "1794724948": "offline",
         "1796309109": "online",
-        "1797198263": "offline"
+        "1797198263": "offline",
+        "1797841271": "online"
       },
       "wss://moonbeam.api.onfinality.io/public-ws": {
         "1792993807": "online",
@@ -3913,7 +3982,8 @@
         "1793625583": "online",
         "1794724948": "offline",
         "1796309109": "online",
-        "1797198263": "offline"
+        "1797198263": "offline",
+        "1797841271": "online"
       }
     }
   },
@@ -3947,6 +4017,9 @@
       "1792993807": "online"
     },
     "by_server": {
+      "159.69.73.223:5125": {
+        "1797841271": "online"
+      },
       "electrum1.groestlcoin.org:50001": {
         "1792993807": "online"
       },
@@ -4027,7 +4100,8 @@
       "1792993807": "online",
       "1793203949": "offline",
       "1793312302": "online",
-      "1793516861": "offline"
+      "1793516861": "offline",
+      "1797902766": "online"
     },
     "by_server": {
       "_metadata": {
@@ -4071,31 +4145,36 @@
         "1792993807": "online",
         "1793203949": "offline",
         "1793312302": "online",
-        "1793516861": "offline"
+        "1793516861": "offline",
+        "1797902766": "online"
       },
       "electrum.hth.foundation:50002": {
         "1792993807": "online",
         "1793203949": "offline",
         "1793312302": "online",
-        "1793516861": "offline"
+        "1793516861": "offline",
+        "1797902766": "online"
       },
       "electrum.hth.foundation:50004": {
         "1792993807": "online",
         "1793203949": "offline",
         "1793312302": "online",
-        "1793516861": "offline"
+        "1793516861": "offline",
+        "1797902766": "online"
       },
       "electrumx.wattxchange.app:50002": {
         "1792993807": "online",
         "1793203949": "offline",
         "1793312302": "online",
-        "1793516861": "offline"
+        "1793516861": "offline",
+        "1797902766": "online"
       },
       "electrumx.wattxchange.app:50004": {
         "1792993807": "online",
         "1793203949": "offline",
         "1793312302": "online",
-        "1793516861": "offline"
+        "1793516861": "offline",
+        "1797902766": "online"
       }
     }
   },
@@ -4757,6 +4836,9 @@
       "1792993807": "online"
     },
     "by_server": {
+      "159.69.73.223:5141": {
+        "1797897674": "online"
+      },
       "kmd.electrum1.cipig.net:10001": {
         "1792993807": "online"
       },
@@ -4802,6 +4884,9 @@
       "1792993807": "online"
     },
     "by_server": {
+      "159.69.73.223:5071": {
+        "1797897674": "online"
+      },
       "lbc.electrum1.cipig.net:10067": {
         "1792993807": "online"
       },
@@ -4827,6 +4912,9 @@
       "1792993807": "online"
     },
     "by_server": {
+      "159.69.73.223:5071": {
+        "1797897674": "online"
+      },
       "lbc.electrum1.cipig.net:10067": {
         "1792993807": "online"
       },
@@ -5672,6 +5760,9 @@
       "https://rpc-mainnet.monadinfra.com": {
         "1792993807": "online"
       },
+      "https://rpc.ankr.com/monad_mainnet": {
+        "1797748215": "online"
+      },
       "https://rpc.monad.xyz": {
         "1792993807": "online"
       },
@@ -5761,7 +5852,9 @@
         "1796702149": "offline",
         "1796705359": "online",
         "1796891878": "offline",
-        "1796894648": "online"
+        "1796894648": "online",
+        "1797841271": "offline",
+        "1797851101": "online"
       },
       "https://moonriver.drpc.org": {
         "1793026562": "online",
@@ -5782,7 +5875,9 @@
         "1796702149": "offline",
         "1796705359": "online",
         "1796891878": "offline",
-        "1796894648": "online"
+        "1796894648": "online",
+        "1797841271": "offline",
+        "1797851101": "online"
       },
       "wss://moonriver.drpc.org": {
         "1793026562": "online",
@@ -6162,11 +6257,11 @@
       },
       "nmc2.bitcoins.sk:57001": {
         "1792993807": "online",
-        "1797733113": "offline"
+        "1797740761": "offline"
       },
       "nmc2.bitcoins.sk:57002": {
         "1792993807": "online",
-        "1797733113": "offline"
+        "1797740761": "offline"
       }
     }
   },
@@ -6192,11 +6287,11 @@
       },
       "nmc2.bitcoins.sk:57001": {
         "1792993807": "online",
-        "1797733113": "offline"
+        "1797740761": "offline"
       },
       "nmc2.bitcoins.sk:57002": {
         "1792993807": "online",
-        "1797733113": "offline"
+        "1797740761": "offline"
       }
     }
   },
@@ -6368,6 +6463,9 @@
       "1793312302": "online"
     },
     "by_server": {
+      "159.69.73.223:5152": {
+        "1797897674": "online"
+      },
       "_metadata": {
         "electrum.pepe.tips:50001": {
           "contact": [
@@ -6525,6 +6623,9 @@
       "1792993807": "online"
     },
     "by_server": {
+      "159.69.73.223:5063": {
+        "1797897674": "online"
+      },
       "_metadata": {
         "electrum02.chainster.org:50001": {
           "contact": [
@@ -6665,6 +6766,9 @@
       "1792993807": "online"
     },
     "by_server": {
+      "159.69.73.223:5004": {
+        "1797841271": "online"
+      },
       "allingas.peercoinexplorer.net:50002": {
         "1792993807": "online"
       },
@@ -7228,6 +7332,19 @@
       }
     }
   },
+  "SHBC": {
+    "all": {
+      "1797902766": "online"
+    },
+    "by_server": {
+      "electrum.shbeebcoin.com:50002": {
+        "1797902766": "online"
+      },
+      "electrum.shbeebcoin.com:50004": {
+        "1797902766": "online"
+      }
+    }
+  },
   "SHIB-KRC20": {
     "all": {},
     "by_server": {
@@ -7309,6 +7426,9 @@
       "1792993807": "online"
     },
     "by_server": {
+      "159.69.73.223:5049": {
+        "1797897674": "online"
+      },
       "sys.electrum1.cipig.net:10064": {
         "1792993807": "online"
       },
@@ -7334,6 +7454,9 @@
       "1792993807": "online"
     },
     "by_server": {
+      "159.69.73.223:5049": {
+        "1797897674": "online"
+      },
       "sys.electrum1.cipig.net:10064": {
         "1792993807": "online"
       },
@@ -7394,7 +7517,8 @@
         "1795957083": "offline",
         "1796238430": "online",
         "1796309109": "offline",
-        "1796776151": "online"
+        "1796776151": "online",
+        "1797951556": "offline"
       },
       "wss://rpc.blockmachine.io": {
         "1794293453": "online"
@@ -7499,7 +7623,8 @@
       "1793717199": "online",
       "1796238430": "offline",
       "1796702149": "online",
-      "1797733113": "offline"
+      "1797740761": "offline",
+      "1797916980": "online"
     },
     "by_server": {
       "1.eu.tokel.electrum.dexstats.info:10077": {
@@ -7508,7 +7633,8 @@
         "1793717199": "online",
         "1796238430": "offline",
         "1796702149": "online",
-        "1797733113": "offline"
+        "1797740761": "offline",
+        "1797916980": "online"
       },
       "1.eu.tokel.electrum.dexstats.info:11077": {
         "1792993807": "online",
@@ -7516,7 +7642,8 @@
         "1793717199": "online",
         "1796238430": "offline",
         "1796702149": "online",
-        "1797733113": "offline"
+        "1797740761": "offline",
+        "1797916980": "online"
       },
       "1.eu.tokel.electrum.dexstats.info:9077": {
         "1792993807": "online",
@@ -7524,7 +7651,8 @@
         "1793717199": "online",
         "1796238430": "offline",
         "1796702149": "online",
-        "1797733113": "offline"
+        "1797740761": "offline",
+        "1797916980": "online"
       },
       "2.eu.tokel.electrum.dexstats.info:10077": {
         "1792993807": "offline"
@@ -8035,7 +8163,8 @@
         "1795957083": "offline",
         "1796238430": "online",
         "1796309109": "offline",
-        "1796776151": "online"
+        "1796776151": "online",
+        "1797951556": "offline"
       },
       "wss://rpc.blockmachine.io": {
         "1794293453": "online"
@@ -8287,6 +8416,46 @@
               "discord": "alviemahmud"
             }
           ]
+        },
+        "vtc.electrum1.cipig.net:20053": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "vtc.electrum1.cipig.net:30053": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "vtc.electrum2.cipig.net:20053": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "vtc.electrum2.cipig.net:30053": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
         }
       },
       "electrumx-vtc.cryptoverted.com:55001": {
@@ -8306,6 +8475,22 @@
       },
       "electrumx.javerity.com:5887": {
         "1792993807": "online"
+      },
+      "vtc.electrum1.cipig.net:20053": {
+        "1797740761": "offline",
+        "1797748215": "online"
+      },
+      "vtc.electrum1.cipig.net:30053": {
+        "1797740761": "offline",
+        "1797748215": "online"
+      },
+      "vtc.electrum2.cipig.net:20053": {
+        "1797740761": "offline",
+        "1797748215": "online"
+      },
+      "vtc.electrum2.cipig.net:30053": {
+        "1797740761": "offline",
+        "1797748215": "online"
       }
     }
   },
@@ -8338,6 +8523,46 @@
               "discord": "alviemahmud"
             }
           ]
+        },
+        "vtc.electrum1.cipig.net:20053": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "vtc.electrum1.cipig.net:30053": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "vtc.electrum2.cipig.net:20053": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "vtc.electrum2.cipig.net:30053": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
         }
       },
       "electrumx-vtc.cryptoverted.com:55001": {
@@ -8357,6 +8582,22 @@
       },
       "electrumx.javerity.com:5887": {
         "1792993807": "online"
+      },
+      "vtc.electrum1.cipig.net:20053": {
+        "1797740761": "offline",
+        "1797748215": "online"
+      },
+      "vtc.electrum1.cipig.net:30053": {
+        "1797740761": "offline",
+        "1797748215": "online"
+      },
+      "vtc.electrum2.cipig.net:20053": {
+        "1797740761": "offline",
+        "1797748215": "online"
+      },
+      "vtc.electrum2.cipig.net:30053": {
+        "1797740761": "offline",
+        "1797748215": "online"
       }
     }
   },
@@ -8605,6 +8846,18 @@
       },
       "fulcrum.pepipierre.fr:50002": {
         "1792993807": "online"
+      },
+      "xec.electrum1.cipig.net:20072": {
+        "1797851101": "online"
+      },
+      "xec.electrum1.cipig.net:30072": {
+        "1797851101": "online"
+      },
+      "xec.electrum2.cipig.net:20072": {
+        "1797851101": "online"
+      },
+      "xec.electrum2.cipig.net:30072": {
+        "1797851101": "online"
       }
     }
   },
