@@ -11,7 +11,7 @@
             "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
         },
         {
-            "url": "https://bnb-mainnet.g.alchemy.com/public"
+            "url": "https://bsc-mainnet.public.blastapi.io"
         },
         {
             "url": "https://bsc-rpc.publicnode.com",
@@ -20,6 +20,12 @@
         {
             "url": "https://bnb.electrum1.cipig.net:18655",
             "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+        },
+        {
+            "url": "https://bsc.api.pocket.network"
+        },
+        {
+            "url": "https://bsc-dataseed.bnbchain.org"
         }
     ]
 }
