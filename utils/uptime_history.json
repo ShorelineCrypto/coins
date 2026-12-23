@@ -981,7 +981,8 @@
         "1792993807": "online"
       },
       "https://bsc-mainnet.public.blastapi.io": {
-        "1797951556": "offline"
+        "1797951556": "offline",
+        "1797989543": "online"
       },
       "https://bsc-rpc.blockreq.com/v1/rpc/public": {
         "1797307036": "online"
