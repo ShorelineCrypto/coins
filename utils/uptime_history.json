@@ -265,6 +265,9 @@
       "https://avalanche-rpc.blockreq.com/v1/rpc/public": {
         "1797307036": "online"
       },
+      "https://avalanche.api.onfinality.io/public/ext/bc/C/rpc": {
+        "1798030164": "online"
+      },
       "https://avalanche.drpc.org": {
         "1792993807": "online"
       },
@@ -284,12 +287,16 @@
         "1792993807": "online"
       },
       "wss://avalanche-rpc.blockreq.com/v1/rpc/public": {
-        "1797307036": "online"
+        "1797307036": "online",
+        "1798342223": "offline"
       },
       "wss://avalanche.drpc.org": {
         "1792993807": "online",
         "1796473438": "offline",
         "1796490988": "online"
+      },
+      "wss://avalanche.gateway.tenderly.co": {
+        "1798393094": "online"
       }
     }
   },
@@ -982,7 +989,7 @@
       },
       "https://bsc-mainnet.public.blastapi.io": {
         "1797951556": "offline",
-        "1797989543": "online"
+        "1798030164": "online"
       },
       "https://bsc-rpc.blockreq.com/v1/rpc/public": {
         "1797307036": "online"
@@ -1001,6 +1008,9 @@
       },
       "https://bsc1.cipig.net:18655": {
         "1792993807": "online"
+      },
+      "https://public-bsc-mainnet.fastnode.io": {
+        "1798083327": "online"
       },
       "https://rpc-bsc.48.club": {
         "1797011372": "online"
@@ -1967,7 +1977,9 @@
   "CLC": {
     "all": {
       "1792993807": "offline",
-      "1797011372": "online"
+      "1797011372": "online",
+      "1798342223": "offline",
+      "1798384625": "online"
     },
     "by_server": {
       "_metadata": {
@@ -2004,11 +2016,15 @@
       },
       "v2.cryptocollider.com:10001": {
         "1792993807": "offline",
-        "1797011372": "online"
+        "1797011372": "online",
+        "1798342223": "offline",
+        "1798384625": "online"
       },
       "v2.cryptocollider.com:5001": {
         "1792993807": "offline",
-        "1797011372": "online"
+        "1797011372": "online",
+        "1798342223": "offline",
+        "1798384625": "online"
       },
       "v2.cryptocollider.com:8443": {
         "1792993807": "offline"
@@ -2416,7 +2432,8 @@
   "DGC": {
     "all": {
       "1792993807": "online",
-      "1797951556": "offline"
+      "1797951556": "offline",
+      "1798083327": "online"
     },
     "by_server": {
       "_metadata": {
@@ -2527,15 +2544,18 @@
       },
       "electrumx.dgc.ewmcx.org:50001": {
         "1792993807": "online",
-        "1797357619": "offline"
+        "1797357619": "offline",
+        "1798083327": "online"
       },
       "electrumx.dgc.ewmcx.org:50002": {
         "1792993807": "online",
-        "1797357619": "offline"
+        "1797357619": "offline",
+        "1798083327": "online"
       },
       "electrumx.dgc.ewmcx.org:50003": {
         "1792993807": "online",
-        "1797357619": "offline"
+        "1797357619": "offline",
+        "1798083327": "online"
       },
       "failover.dgc.ewmcx.biz:50002": {
         "1792993807": "online",
@@ -3169,7 +3189,9 @@
         "1797951556": "online"
       },
       "https://geth-at.etc-network.info": {
-        "1797951556": "online"
+        "1797951556": "online",
+        "1798384625": "offline",
+        "1798393094": "online"
       },
       "https://rpc.classix.dev": {
         "1796702149": "online"
@@ -3198,6 +3220,9 @@
       "https://eth.nodely.dev": {
         "1797307036": "online"
       },
+      "https://eth.senseinode.com": {
+        "1798085938": "online"
+      },
       "https://ethereum-mainnet.rpc.thyme.sh/public": {
         "1797064668": "online"
       },
@@ -3206,6 +3231,9 @@
       },
       "https://mainnet.gateway.tenderly.co": {
         "1792993807": "online"
+      },
+      "https://nodes.mewapi.io/rpc/eth": {
+        "1798030164": "offline"
       },
       "https://rpc-eth.blockmachine.io": {
         "1797307036": "online"
@@ -3972,7 +4000,8 @@
         "1794724948": "offline",
         "1796309109": "online",
         "1797198263": "offline",
-        "1797841271": "online"
+        "1797841271": "online",
+        "1798342223": "offline"
       },
       "wss://moonbeam.api.onfinality.io/public-ws": {
         "1792993807": "online",
@@ -3984,7 +4013,8 @@
         "1794724948": "offline",
         "1796309109": "online",
         "1797198263": "offline",
-        "1797841271": "online"
+        "1797841271": "online",
+        "1798342223": "offline"
       }
     }
   },
@@ -4142,6 +4172,9 @@
           ]
         }
       },
+      "electrum-hth2.wattxchange.app:443": {
+        "1798384625": "online"
+      },
       "electrum.hth.foundation:50001": {
         "1792993807": "online",
         "1793203949": "offline",
@@ -4214,11 +4247,17 @@
       "https://rpc.hypurrscan.io": {
         "1792993807": "online"
       },
+      "https://rpc.swiftnodes.io/rpc/hyperliquid": {
+        "1798030164": "online"
+      },
       "wss://hyperliquid-rpc.publicnode.com": {
         "1797239628": "online"
       },
       "wss://hyperliquid.drpc.org": {
         "1792993807": "online"
+      },
+      "wss://rpc.swiftnodes.io/ws/hyperliquid": {
+        "1798030164": "online"
       }
     }
   },
@@ -5862,7 +5901,8 @@
         "1796238430": "offline",
         "1796894648": "online",
         "1797636034": "offline",
-        "1797641648": "online"
+        "1797641648": "online",
+        "1798342223": "offline"
       },
       "https://rpc.api.moonriver.moonbeam.network": {
         "1796702149": "online",
@@ -5885,7 +5925,8 @@
         "1796238430": "offline",
         "1796894648": "online",
         "1797636034": "offline",
-        "1797641648": "online"
+        "1797641648": "online",
+        "1798342223": "offline"
       },
       "wss://wss.api.moonriver.moonbeam.network": {
         "1796702149": "online",
@@ -6406,8 +6447,18 @@
       "https://rpc.osmosis.zone": {
         "1792993807": "online"
       },
+      "https://rpc.swiftnodes.io/rpc/osmosis": {
+        "1798030164": "online",
+        "1798342223": "offline",
+        "1798384625": "online"
+      },
       "wss://osmosis-rpc.publicnode.com/websocket": {
         "1792993807": "online"
+      },
+      "wss://rpc.swiftnodes.io/ws/osmosis": {
+        "1798030164": "online",
+        "1798342223": "offline",
+        "1798384625": "online"
       }
     }
   },
@@ -6704,6 +6755,9 @@
       "https://poly.api.pocket.network": {
         "1792993807": "online"
       },
+      "https://polygon-bor-mainnet.rpc.services.stakecraft.com": {
+        "1798083327": "online"
+      },
       "https://polygon-bor-rpc.blockreq.com/v1/rpc/public": {
         "1797307036": "online"
       },
@@ -6737,6 +6791,9 @@
       },
       "wss://polygon.gateway.tenderly.co": {
         "1792993807": "online"
+      },
+      "wss://rpc-mainnet.matic.quiknode.pro": {
+        "1798393094": "online"
       },
       "wss://rpc-polygon.blockmachine.io": {
         "1797307036": "online"
@@ -7519,7 +7576,9 @@
         "1796238430": "online",
         "1796309109": "offline",
         "1796776151": "online",
-        "1797951556": "offline"
+        "1797951556": "offline",
+        "1798342223": "online",
+        "1798384625": "offline"
       },
       "wss://rpc.blockmachine.io": {
         "1794293453": "online"
@@ -8165,7 +8224,9 @@
         "1796238430": "online",
         "1796309109": "offline",
         "1796776151": "online",
-        "1797951556": "offline"
+        "1797951556": "offline",
+        "1798342223": "online",
+        "1798384625": "offline"
       },
       "wss://rpc.blockmachine.io": {
         "1794293453": "online"
@@ -8204,7 +8265,9 @@
         "1796957790": "offline",
         "1797011372": "online",
         "1797036795": "offline",
-        "1797087058": "online"
+        "1797087058": "online",
+        "1798384625": "offline",
+        "1798393094": "online"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1792993807": "online"
@@ -8658,6 +8721,12 @@
       },
       "wam.zcd.lol:50004": {
         "1793787594": "online"
+      },
+      "wamcoin.vslabs.co.in:50002": {
+        "1798342223": "online"
+      },
+      "wamcoin.vslabs.co.in:50004": {
+        "1798342223": "online"
       }
     }
   },
@@ -8824,7 +8893,9 @@
         "1796957790": "offline",
         "1797011372": "online",
         "1797036795": "offline",
-        "1797087058": "online"
+        "1797087058": "online",
+        "1798384625": "offline",
+        "1798393094": "online"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1792993807": "online"
@@ -9130,6 +9201,9 @@
       },
       "wss://plasma.drpc.org": {
         "1793026562": "offline"
+      },
+      "wss://rpc.swiftnodes.io/ws/plasma": {
+        "1798030164": "online"
       }
     }
   },
