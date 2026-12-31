@@ -29658,6 +29658,10 @@
                 "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
             },
             {
+                "url": "https://bittensor.web3cdn.rest",
+                "ws_url": "wss://bittensor.web3cdn.rest"
+            },
+            {
                 "url": "https://lite.chain.opentensor.ai",
                 "ws_url": "wss://lite.chain.opentensor.ai"
             },
@@ -32349,6 +32353,10 @@
             {
                 "url": "https://bittensor-finney.api.onfinality.io/public",
                 "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
+            },
+            {
+                "url": "https://bittensor.web3cdn.rest",
+                "ws_url": "wss://bittensor.web3cdn.rest"
             },
             {
                 "url": "https://lite.chain.opentensor.ai",

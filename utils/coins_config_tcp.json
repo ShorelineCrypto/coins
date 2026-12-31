@@ -12363,6 +12363,9 @@
         "fallback_swap_contract": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
         "nodes": [
             {
+                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=61"
+            },
+            {
                 "url": "https://etc.etcdesktop.com"
             },
             {
@@ -24689,6 +24692,9 @@
         "fallback_swap_contract": "0x61EEC271c38D713F47774bC3F87916f518995048",
         "nodes": [
             {
+                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=143"
+            },
+            {
                 "url": "https://infra.originstake.com/monad/evm"
             },
             {
@@ -33944,6 +33950,10 @@
                 "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
             },
             {
+                "url": "https://bittensor.web3cdn.rest",
+                "ws_url": "wss://bittensor.web3cdn.rest"
+            },
+            {
                 "url": "https://lite.chain.opentensor.ai",
                 "ws_url": "wss://lite.chain.opentensor.ai"
             },
@@ -37318,6 +37328,10 @@
                 "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
             },
             {
+                "url": "https://bittensor.web3cdn.rest",
+                "ws_url": "wss://bittensor.web3cdn.rest"
+            },
+            {
                 "url": "https://lite.chain.opentensor.ai",
                 "ws_url": "wss://lite.chain.opentensor.ai"
             },
@@ -37365,9 +37379,6 @@
         "nodes": [
             {
                 "url": "https://50.rpc.thirdweb.com"
-            },
-            {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50"
             },
             {
                 "url": "https://rpc.ankr.com/xdc"
@@ -41177,9 +41188,6 @@
                 "url": "https://50.rpc.thirdweb.com"
             },
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50"
-            },
-            {
                 "url": "https://rpc.ankr.com/xdc"
             },
             {
@@ -41790,6 +41798,9 @@
         "nodes": [
             {
                 "url": "https://9745.rpc.thirdweb.com"
+            },
+            {
+                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=9745"
             },
             {
                 "url": "https://plasma.api.onfinality.io/public",
