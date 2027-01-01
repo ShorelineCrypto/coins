@@ -1115,15 +1115,18 @@
       },
       "electrumserver01.globalboost.info:50011": {
         "1792993807": "online",
-        "1798739986": "offline"
+        "1798739986": "offline",
+        "1798781269": "online"
       },
       "electrumserver01.globalboost.info:50013": {
         "1792993807": "online",
-        "1798739986": "offline"
+        "1798739986": "offline",
+        "1798781269": "online"
       },
       "electrumserver01.globalboost.info:50014": {
         "1792993807": "online",
-        "1798739986": "offline"
+        "1798739986": "offline",
+        "1798781269": "online"
       },
       "electrumserver02.globalboost.info:50011": {
         "1792993807": "online"
@@ -7953,7 +7956,8 @@
         "1798342223": "online",
         "1798384625": "offline",
         "1798739986": "online",
-        "1798753985": "offline"
+        "1798753985": "offline",
+        "1798781269": "online"
       },
       "wss://lite.chain.opentensor.ai": {
         "1798539864": "online"
@@ -8611,7 +8615,8 @@
         "1798342223": "online",
         "1798384625": "offline",
         "1798739986": "online",
-        "1798753985": "offline"
+        "1798753985": "offline",
+        "1798781269": "online"
       },
       "wss://lite.chain.opentensor.ai": {
         "1798539864": "online"
@@ -9602,7 +9607,8 @@
         "1798548000": "online",
         "1798549713": "offline",
         "1798739986": "online",
-        "1798753985": "offline"
+        "1798753985": "offline",
+        "1798781269": "online"
       },
       "https://plasma.api.onfinality.io/public": {
         "1792993807": "online",
