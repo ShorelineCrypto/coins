@@ -2093,6 +2093,10 @@
             },
             {
                 "url": "https://rpc.cosmos.directory/cosmoshub"
+            },
+            {
+                "url": "https://rpc.lavenderfive.com/cosmoshub",
+                "ws_url": "wss://rpc.lavenderfive.com/cosmoshub/websocket"
             }
         ],
         "explorer_block_url": "block/",
@@ -2479,6 +2483,10 @@
         "nodes": [
             {
                 "url": "https://api.avax-test.network/ext/bc/C/rpc"
+            },
+            {
+                "url": "https://avalanche-fuji-c-chain-rpc.publicnode.com",
+                "ws_url": "wss://avalanche-fuji-c-chain-rpc.publicnode.com"
             }
         ],
         "explorer_block_url": "block/"
@@ -5998,7 +6006,8 @@
         "fallback_swap_contract": "0xcCD17C913aD7b772755Ad4F0BDFF7B34C6339150",
         "nodes": [
             {
-                "url": "https://data-seed-prebsc-1-s2.binance.org:8545"
+                "url": "https://bsc-testnet-rpc.publicnode.com",
+                "ws_url": "wss://bsc-testnet-rpc.publicnode.com"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -6647,18 +6656,6 @@
             "homepage": "https://globalboo.st"
         },
         "electrum": [
-            {
-                "url": "electrumserver01.globalboost.info:50011",
-                "protocol": "TCP"
-            },
-            {
-                "url": "electrumserver01.globalboost.info:50013",
-                "protocol": "WSS"
-            },
-            {
-                "url": "electrumserver01.globalboost.info:50014",
-                "protocol": "SSL"
-            },
             {
                 "url": "electrumserver02.globalboost.info:50011",
                 "protocol": "TCP"
@@ -16021,6 +16018,9 @@
         "fallback_swap_contract": "0x304896fc2F242f13dd852b412E7B60C5F495B79c",
         "nodes": [
             {
+                "url": "https://246.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://rpc.energyweb.org",
                 "ws_url": "wss://rpc.energyweb.org/ws"
             }
@@ -21537,6 +21537,10 @@
                 "ws_url": "wss://hyperliquid-rpc.publicnode.com"
             },
             {
+                "url": "https://hyperliquid.api.onfinality.io/evm/public",
+                "ws_url": "wss://hyperliquid.api.onfinality.io/evm/public-ws"
+            },
+            {
                 "url": "https://hyperliquid.api.pocket.network"
             },
             {
@@ -21823,48 +21827,6 @@
             },
             {
                 "url": "il8p.electrumx.transcenders.name:50003",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "coins@ewmci.com"
-                    },
-                    {
-                        "discord": "[CryptoStan]#9341"
-                    },
-                    {
-                        "twitter": "EwmciL"
-                    },
-                    {
-                        "reddit": "InfiniLooP"
-                    },
-                    {
-                        "github": "WikiMin3R"
-                    }
-                ]
-            },
-            {
-                "url": "il9p.electrumx.transcenders.name:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "coins@ewmci.com"
-                    },
-                    {
-                        "discord": "[CryptoStan]#9341"
-                    },
-                    {
-                        "twitter": "EwmciL"
-                    },
-                    {
-                        "reddit": "InfiniLooP"
-                    },
-                    {
-                        "github": "WikiMin3R"
-                    }
-                ]
-            },
-            {
-                "url": "il9p.electrumx.transcenders.name:50003",
                 "protocol": "WSS",
                 "contact": [
                     {
@@ -30187,92 +30149,8 @@
             "type": "UTXO"
         },
         "derivation_path": "m/44'/50'",
-        "electrum": [
-            {
-                "url": "electrumx.nvc.ewmcx.org:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "coins@ewmci.com"
-                    },
-                    {
-                        "discord": "[CryptoStan]#9341"
-                    },
-                    {
-                        "twitter": "EwmciL"
-                    },
-                    {
-                        "reddit": "NovacoinCommunity"
-                    },
-                    {
-                        "github": "novacoin-project"
-                    }
-                ]
-            },
-            {
-                "url": "electrumx.nvc.ewmcx.org:50003",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "coins@ewmci.com"
-                    },
-                    {
-                        "discord": "[CryptoStan]#9341"
-                    },
-                    {
-                        "twitter": "EwmciL"
-                    },
-                    {
-                        "reddit": "NovacoinCommunity"
-                    },
-                    {
-                        "github": "novacoin-project"
-                    }
-                ]
-            },
-            {
-                "url": "failover.nvc.ewmcx.biz:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "coins@ewmci.com"
-                    },
-                    {
-                        "discord": "[CryptoStan]#9341"
-                    },
-                    {
-                        "twitter": "EwmciL"
-                    },
-                    {
-                        "reddit": "NovacoinCommunity"
-                    },
-                    {
-                        "github": "novacoin-project"
-                    }
-                ]
-            },
-            {
-                "url": "failover.nvc.ewmcx.biz:50003",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "coins@ewmci.com"
-                    },
-                    {
-                        "discord": "[CryptoStan]#9341"
-                    },
-                    {
-                        "twitter": "EwmciL"
-                    },
-                    {
-                        "reddit": "NovacoinCommunity"
-                    },
-                    {
-                        "github": "novacoin-project"
-                    }
-                ]
-            }
-        ],
+        "electrum": [],
+        "delisted": true,
         "explorer_block_url": "block/"
     },
     "NVC-BEP20": {
@@ -36483,54 +36361,6 @@
         },
         "electrum": [
             {
-                "url": "electrum1.runebase.io:50001",
-                "protocol": "TCP",
-                "contact": [
-                    {
-                        "email": "support@runebase.io"
-                    },
-                    {
-                        "discord": "Bago#7842"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.runebase.io:50001",
-                "protocol": "TCP",
-                "contact": [
-                    {
-                        "email": "support@runebase.io"
-                    },
-                    {
-                        "discord": "Bago#7842"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.runebase.io:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "support@runebase.io"
-                    },
-                    {
-                        "discord": "Bago#7842"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.runebase.io:50004",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "support@runebase.io"
-                    },
-                    {
-                        "discord": "Bago#7842"
-                    }
-                ]
-            },
-            {
                 "url": "electrum3.runebase.io:50001",
                 "protocol": "TCP",
                 "contact": [
@@ -42587,11 +42417,11 @@
                 "ws_url": "wss://hyperliquid-rpc.publicnode.com"
             },
             {
-                "url": "https://hyperliquid.api.pocket.network"
+                "url": "https://hyperliquid.api.onfinality.io/evm/public",
+                "ws_url": "wss://hyperliquid.api.onfinality.io/evm/public-ws"
             },
             {
-                "url": "https://hyperliquid.web3cdn.rest",
-                "ws_url": "wss://hyperliquid.web3cdn.rest"
+                "url": "https://hyperliquid.api.pocket.network"
             },
             {
                 "url": "https://rpc.nodeflare.app/hl/public",
@@ -43352,11 +43182,11 @@
                 "ws_url": "wss://hyperliquid-rpc.publicnode.com"
             },
             {
-                "url": "https://hyperliquid.api.pocket.network"
+                "url": "https://hyperliquid.api.onfinality.io/evm/public",
+                "ws_url": "wss://hyperliquid.api.onfinality.io/evm/public-ws"
             },
             {
-                "url": "https://hyperliquid.web3cdn.rest",
-                "ws_url": "wss://hyperliquid.web3cdn.rest"
+                "url": "https://hyperliquid.api.pocket.network"
             },
             {
                 "url": "https://rpc.nodeflare.app/hl/public",
@@ -44481,11 +44311,11 @@
                 "ws_url": "wss://hyperliquid-rpc.publicnode.com"
             },
             {
-                "url": "https://hyperliquid.api.pocket.network"
+                "url": "https://hyperliquid.api.onfinality.io/evm/public",
+                "ws_url": "wss://hyperliquid.api.onfinality.io/evm/public-ws"
             },
             {
-                "url": "https://hyperliquid.web3cdn.rest",
-                "ws_url": "wss://hyperliquid.web3cdn.rest"
+                "url": "https://hyperliquid.api.pocket.network"
             },
             {
                 "url": "https://rpc.nodeflare.app/hl/public",
